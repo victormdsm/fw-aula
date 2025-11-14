@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth bg-gradient-to-br from-blue-50 via-blue-100 to-blue-50">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriel: Autista, Orgulhoso e Único</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Heroicons CDN -->
+  <script src="https://unpkg.com/feather-icons"></script>
+  <style>
+    /* Custom gradients */
+    .text-autism {
+      background: linear-gradient(90deg, #2463eb, #5bb8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-pride {
+      background: linear-gradient(90deg, #e40303, #ffed00, #008026, #004dff, #750787);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-therian {
+      background: linear-gradient(90deg, #4b5563, #9ca3af);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-cringe {
+      background: linear-gradient(90deg, #db2777, #f9a8d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-gado {
+      background: linear-gradient(90deg, #ca8a04, #fde68a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-petista {
+      background: linear-gradient(90deg, #dc2626, #f87171);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 25px var(--tw-shadow-color);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center font-sans text-gray-700">
+
+  <header class="w-full bg-white/90 backdrop-blur-lg shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto py-8 px-6 text-center">
+      <h1 class="text-5xl font-extrabold text-autism drop-shadow-md select-none tracking-tight">
+        Gabriel: Autista, Orgulhoso e Único
+      </h1>
+      <p class="mt-3 max-w-3xl mx-auto text-lg text-gray-600 sm:text-xl sm:leading-relaxed">
+        Celebrando a diversidade, singularidade e o orgulho de ser quem é. Um convite à inclusão, respeito e amor.
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-7xl w-full px-6 py-12 grid gap-14 lg:grid-cols-2">
+
+    <!-- Card Template Component -->
+    <template id="reason-card">
+      <article class="group relative bg-white rounded-2xl shadow-lg p-6 transition-transform duration-300 card-hover cursor-default">
+        <header class="flex items-center space-x-4 mb-4">
+          <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-full flex justify-center items-center text-blue-600 group-hover:text-blue-700 transition-colors shadow-md">
+            <!-- Icon placeholder -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v-6M4 12l1.8-1.8M20 12l-1.8-1.8M12 4v6"></path></svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 group-hover:text-gray-800 transition-colors"></h3>
+        </header>
+        <p class="text-gray-600 leading-relaxed"></p>
+      </article>
+    </template>
+
+    <!-- Seção: Autismo -->
+    <section aria-labelledby="autism-title" class="space-y-8">
+      <h2 id="autism-title" class="text-3xl font-extrabold text-autism text-center select-none tracking-wide drop-shadow-md">
+        10 Motivos Pelo Gabriel Ser Autista
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 11-16 0 8 8 0 0116 0z"></path><path d="M12 8v4"></path><path d="M12 16h.01"></path></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Hiperfoco em Pokémon</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Incrível atenção e paixão pelos Pokémon, mostrando uma concentração profunda e admiração pelo universo.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 18h13M4 12h.01"></path></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Interesse por Dinossauros</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Fascínio por fatos e detalhes sobre dinossauros, mostrando uma memória impressionante.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12M12 6v12"></path></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Amor pelo Basquete</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Acompanha jogos e regras com fascínio, demonstrando interesse por atividades estruturadas.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Enfileirar Carros de Brinquedo</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Organiza seus carros em fila, criando um ambiente seguro e confortável.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="6" rx="2" ry="2"></rect></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Rotinas e Previsibilidade</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Seguir rotinas diárias promove estabilidade emocional e conforto.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8"></path></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Comunicação Singular</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Expressa-se de jeito único, com frases e ideias próprias.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15 8 21 9 17 14 18 21 12 18 6 21 7 14 3 9 9 8 12 2"></polygon></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Detalhismo Admirável</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Nota detalhes que outros não percebem, uma força especial.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><wavepath d="M2 12h20"></wavepath></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Reações Sensoriais Sensíveis</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Barulhos e luzes fortes podem incomodar, mostrando suas necessidades especiais.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><heart></heart></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Afeto e Cuidado</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Demonstra carinho e conecta de maneira especial com pessoas queridas.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow card-hover cursor-default">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-blue-100 text-blue-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><shield></shield></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900">Resiliência e Coragem</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Enfrenta desafios e bullying com força e dignidade exemplar.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Orgulho LGBTQ+ -->
+    <section aria-labelledby="pride-title" class="space-y-8">
+      <h2 id="pride-title" class="text-3xl font-extrabold text-pride text-center select-none tracking-wide drop-shadow-md">
+        5 Motivos Pelo Gabriel Ser Gay e Orgulhoso
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-pink-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center text-pink-600 group-hover:text-pink-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><heart></heart></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900 group-hover:text-pink-800 transition-colors">Autenticidade</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel abraça quem ele é com orgulho e sinceridade.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-purple-600 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 group-hover:text-purple-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><star></star></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900 group-hover:text-purple-800 transition-colors">Coragem</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Ser verdadeiro em um mundo que nem sempre aceita exige muita coragem.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-blue-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 group-hover:text-blue-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><users></users></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900 group-hover:text-blue-800 transition-colors">Amor e Empatia</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Compartilha amor e promove compreensão, um exemplo lindo para todos.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-green-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 group-hover:text-green-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><arrow-up></arrow-up></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900 group-hover:text-green-800 transition-colors">Ascensão Pessoal</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Supera preconceitos e cresce a cada dia, inspirando quem está ao seu redor.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-yellow-400 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 group-hover:text-yellow-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><heart></heart></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-900 group-hover:text-yellow-700 transition-colors">Inspirar Inclusão</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel inspira o mundo a ser mais justo, inclusivo e amoroso para todos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Therian Section -->
+    <section aria-labelledby="therian-title" class="space-y-8">
+      <h2 id="therian-title" class="text-3xl font-extrabold text-therian text-center select-none tracking-wide drop-shadow-md">
+        3 Motivos Para Comemorar Gabriel Ser Therian
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-gray-600 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-700 group-hover:text-gray-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.14 2 5 5.14 5 9c0 5 7 13 7 13s7-8 7-13c0-3.86-3.14-7-7-7z"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-700 group-hover:text-gray-900 transition-colors">Conexão Profunda com a Natureza</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel sente uma ligação única com o mundo natural e seus instintos.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-gray-700 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-700 group-hover:text-gray-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 12c1.38 0 2.5-1.12 2.5-2.5s-1.12-2.5-2.5-2.5-2.5 1.12-2.5 2.5 1.12 2.5 2.5 2.5z"/><path d="M12 14v6"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-700 group-hover:text-gray-900 transition-colors">Autoconhecimento</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Explorar sua identidade therian o ajuda a entender melhor a si mesmo.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-gray-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-700 group-hover:text-gray-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20"/><path d="M6 12h12"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-gray-700 group-hover:text-gray-900 transition-colors">Expressão Única</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Ser therian é uma forma especial de expressar sua individualidade.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cringe Section -->
+    <section aria-labelledby="cringe-title" class="space-y-8">
+      <h2 id="cringe-title" class="text-3xl font-extrabold text-cringe text-center select-none tracking-wide drop-shadow-md">
+        3 Motivos Para Amar Gabriel Ser Cringe
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-pink-600 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-pink-300 rounded-full flex items-center justify-center text-pink-700 group-hover:text-pink-900 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-pink-700 group-hover:text-pink-900 transition-colors">Espontaneidade e Alegria</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel não tem medo de ser ele mesmo, com todo seu brilho e leveza.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-pink-400 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-pink-100 rounded-full flex items-center justify-center text-pink-600 group-hover:text-pink-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><star></star></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-pink-600 group-hover:text-pink-700 transition-colors">Leva a Vida com Humor</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Encontra alegria onde poucos veem, trazendo luz e risadas.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-pink-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-pink-200 rounded-full flex items-center justify-center text-pink-700 group-hover:text-pink-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><smile></smile></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-pink-700 group-hover:text-pink-800 transition-colors">Inspira Autenticidade</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Mostra que ser cringe é uma forma linda de ser genuíno.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gado Section -->
+    <section aria-labelledby="gado-title" class="space-y-8">
+      <h2 id="gado-title" class="text-3xl font-extrabold text-gado text-center select-none tracking-wide drop-shadow-md">
+        3 Motivos Para Celebrar Gabriel Ser Gado
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-yellow-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-yellow-200 rounded-full flex items-center justify-center text-yellow-700 group-hover:text-yellow-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><heart></heart></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-yellow-700 group-hover:text-yellow-800 transition-colors">Fidelidade e Dedicação</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel demonstra compromisso verdadeiro nas suas relações e paixões.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-yellow-400 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 group-hover:text-yellow-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><users></users></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-yellow-600 group-hover:text-yellow-700 transition-colors">Empatia Com o Outro</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Se importa profundamente com as pessoas que ama, mostrando sensibilidade.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-yellow-300 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-yellow-50 rounded-full flex items-center justify-center text-yellow-500 group-hover:text-yellow-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><shield></shield></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-yellow-500 group-hover:text-yellow-600 transition-colors">Lealdade</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Valoriza relações duradouras e respeitosas, um exemplo de lealdade.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Petista Section -->
+    <section aria-labelledby="petista-title" class="space-y-8">
+      <h2 id="petista-title" class="text-3xl font-extrabold text-petista text-center select-none tracking-wide drop-shadow-md">
+        3 Motivos Para Comemorar Gabriel Ser Petista
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2">
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-red-600 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-red-200 rounded-full flex items-center justify-center text-red-700 group-hover:text-red-800 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><users></users></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-red-700 group-hover:text-red-800 transition-colors">Engajamento Social</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Gabriel demonstra interesse e luta por justiça social e igualdade.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-red-500 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center text-red-600 group-hover:text-red-700 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><heart></heart></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-red-600 group-hover:text-red-700 transition-colors">Solidariedade</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Promove apoio mútuo e união entre as pessoas para construir um mundo melhor.</p>
+        </article>
+        <article class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-shadow cursor-default border-l-8 border-red-400 group">
+          <header class="flex items-center space-x-3 mb-3">
+            <div class="w-10 h-10 bg-red-50 rounded-full flex items-center justify-center text-red-500 group-hover:text-red-600 shadow-md">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><shield></shield></svg>
+            </div>
+            <h3 class="text-lg font-semibold text-red-500 group-hover:text-red-600 transition-colors">Coragem Política</h3>
+          </header>
+          <p class="text-gray-600 leading-relaxed">Não tem medo de expressar suas ideias e participar democraticamente.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mt-20 w-full bg-white/90 backdrop-blur-lg shadow-inner py-8 text-center text-gray-500 text-sm select-none">
+    © 2025 Gabriel - Celebrando Diversidade & Respeito
+  </footer>
+
+  <script>
+    feather.replace()
+  </script>
+</body>
+</html>
